@@ -48,6 +48,8 @@ Weekly checks are sufficient for the intended workload. The displayed next execu
 
 ## Related documents
 
+- [OpenAPI specification](https://github.com/ednanf/nudge/blob/main/OpenAPI.yaml): all implemented REST operations and schemas.
+
 - [Project README](https://github.com/ednanf/nudge/blob/main/README.md): installation and usage overview.
 - [Original specification](https://github.com/ednanf/nudge/blob/main/docs/specification.md): original requirements, not a record of current runtime details.
 - [Verification notes](https://github.com/ednanf/nudge/blob/main/docs/verification.md): implementation test scope and historical checks.
